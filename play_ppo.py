@@ -10,7 +10,7 @@ SERVER = ROOT / "src/overcooked_demo/server"
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--model", choices=["main", "human-v2"], default="human-v2")
+    parser.add_argument("--model", choices=["main", "human-v2", "ppo_bc"], default="human-v2")
     version = parser.parse_args().model
     checkpoint = ROOT / "results/ppo" / version / "policy.pt"
     if not checkpoint.is_file():

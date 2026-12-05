@@ -1,0 +1,12 @@
+{
+  "layout": "cramped_room",
+  "horizon": 200,
+  "episodes": 4800,
+  "seed": 7,
+  "partner": "bc",
+  "bc": "results/my_bc/bc.pt",
+  "init": null,
+  "lr": 0.0003,
+  "stuck_time": 3,
+  "seconds": 639.332911558995
+}

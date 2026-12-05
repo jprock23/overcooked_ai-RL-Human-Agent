@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.10.*"
 resolution-markers = [
     "platform_machine == 'x86_64' and sys_platform == 'darwin'",
@@ -1337,8 +1337,10 @@ dependencies = [
     { name = "dill" },
     { name = "gymnasium" },
     { name = "ipywidgets" },
+    { name = "matplotlib" },
     { name = "numpy" },
     { name = "opencv-python" },
+    { name = "pandas" },
     { name = "pygame" },
     { name = "scipy" },
     { name = "setuptools" },
@@ -1366,8 +1368,10 @@ requires-dist = [
     { name = "ipykernel", marker = "extra == 'harl'" },
     { name = "ipywidgets" },
     { name = "lz4", marker = "extra == 'harl'" },
+    { name = "matplotlib", specifier = ">=3.10.9" },
     { name = "numpy", specifier = "<2" },
     { name = "opencv-python" },
+    { name = "pandas", specifier = ">=2.3.3" },
     { name = "pygame" },
     { name = "ray", extras = ["rllib", "tune"], marker = "extra == 'harl'", specifier = "==2.2" },
     { name = "scipy" },

@@ -1,0 +1,3 @@
+model,layout,split,seed,episodes,samples,best_epoch,val_loss,val_acc
+bc,cramped_room,train,0,28,33576,6,0.7316067814826965,0.7600332498550415
+hp,cramped_room,test,0,10,12026,15,0.7276774048805237,0.7436643242835999
